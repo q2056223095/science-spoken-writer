@@ -1,4 +1,4 @@
 interface:
   display_name: 中文文案写作
   short_description: 把主题、素材和草稿写成可直接使用的中文文案，支持图文、口播、润色和跨平台改写
-  default_prompt: 用 $science-spoken-writer 把下面的素材写成一版可直接发布的中文文案，保留事实，语气自然。
+  default_prompt: 用 $science-spoken-writer 写一版中文文案。我会给出主题或素材，也可以补充写给谁、想让对方听懂什么或做什么、发在哪里和要多长。
